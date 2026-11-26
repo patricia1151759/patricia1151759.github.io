@@ -1,0 +1,11 @@
+.kolom {
+    float: left;
+    width: 50%;
+    padding: 10px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10px;
+}
