@@ -1,0 +1,21 @@
+body {
+    font-size: 1.25em;
+    margin: 0 10px;
+}
+
+article {
+    margin-bottom: 10px;
+    clear: both;
+}
+
+article:nth-of-type(odd) img {
+    float: left;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+article:nth-of-type(even) img {
+    float: right;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
