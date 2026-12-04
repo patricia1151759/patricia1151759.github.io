@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Labo 10 - Bootstrap 5 Grid</title>
+    <!-- Bootstrap 5 CDN -->
+    <link rel="stylesheet" href="style/bootstrap-grid.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrao@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Eigen style -->
+    <link href="style/style.css" rel="stylesheet">
+    <style>
+        .demo-box{
+            background-color: #e9ecef;
+            border: 1px solid #ced4da;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container my-4">
+    <h2>oefening 2: Responsive Grid</h2>
+    <p>1 kolom bij Mobile(&lt;768px), 2 koloms bij Tablet (&ge;768px) en 4 koloms bij Desktop (&ge;992px).</p>
+
+    <!--
+    col-12   --> 1 kolom behoudt 12 delen (Mobile)
+    col-md-6 --> bij Tablet elk box behoud 6 delen (12/6=2 koloms)
+    col-lg-3 --> bij Desktop behoudt elke box 3 delen (12/3 = 4 koloms)
+    -->
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class ="demo-box">kolom 1</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class ="demo-box">kolom 2</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class ="demo-box">kolom 3</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <div class ="demo-box">kolom 4</div>
+            </div>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
